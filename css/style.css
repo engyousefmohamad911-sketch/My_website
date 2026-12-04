@@ -1,0 +1,387 @@
+
+/* 1. Variables and reset */
+
+:root {
+    --dark: #202b3c;
+    --brand: #2878b9;
+    --accent: #8ecae6;
+    --cream: #f4f7fa;
+    --text: #263238;
+    --radius: 12px;
+    --shadow: 0 8px 24px rgba(0, 0, 0, .10);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+/* 2. Container and header */
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 0;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 4%;
+    background: var(--dark);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #fff;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.menu-btn {
+    display: none;
+}
+
+/* 3. Hero */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 0 4%;
+
+    background:
+        linear-gradient(rgba(32, 43, 60, .75), rgba(32, 43, 60, .75)),
+        url("../images/hero.jpg") center / cover;
+}
+
+.hero-text {
+    max-width: 550px;
+    color: #fff;
+}
+
+.tag {
+    color: var(--accent);
+    font-size: .9rem;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 16px;
+}
+
+.hero-text .lead {
+    margin-bottom: 24px;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+    color: var(--accent);
+}
+
+.hero-stats strong {
+    display: block;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+/* 4. Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 11px 25px;
+    border-radius: 30px;
+    background: var(--brand);
+    border: 2px solid var(--brand);
+    color: #fff;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--dark);
+}
+
+/* 5. Sections and cards */
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+}
+
+.section-sub {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    background: #fff;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card-body p {
+    margin-bottom: 12px;
+}
+
+.price {
+    color: var(--brand);
+    font-weight: bold;
+}
+
+/* 6. Call to action and footer */
+
+.cta {
+    background: var(--dark);
+    color: #fff;
+    text-align: center;
+    padding: 60px 4%;
+}
+
+.cta h2 {
+    margin-bottom: 10px;
+}
+
+.cta p {
+    margin-bottom: 24px;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 28px 4%;
+    background: #17202d;
+    color: #fff;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.site-footer a:hover {
+    color: var(--accent);
+}
+
+/* 7. Products and contact pages */
+
+.page-title {
+    background: var(--dark);
+    color: #fff;
+    text-align: center;
+    padding: 55px 4%;
+}
+
+.page-title h1 {
+    font-size: 2.3rem;
+}
+
+.page-title p {
+    color: var(--accent);
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.form, .info {
+    background: #fff;
+    padding: 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.form label {
+    display: block;
+    font-weight: bold;
+    margin: 16px 0 6px;
+}
+
+.form input,
+.form select,
+.form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: var(--cream);
+    font: inherit;
+}
+
+.form textarea {
+    min-height: 130px;
+}
+
+.form .btn {
+    margin-top: 20px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.info h2 {
+    margin-bottom: 15px;
+}
+
+.info dt {
+    font-weight: bold;
+    color: var(--brand);
+    margin-top: 14px;
+}
+
+/* 8. Responsive */
+
+@media (max-width: 900px) {
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 640px) {
+
+    .menu-btn {
+        display: block;
+        background: none;
+        border: 0;
+        color: #fff;
+        font-size: 1.8rem;
+        cursor: pointer;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--dark);
+    }
+
+    nav.open {
+        display: block;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 14px 4%;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero {
+        padding: 60px 4%;
+    }
+
+    .hero-stats {
+        gap: 15px;
+        font-size: .8rem;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+}

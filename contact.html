@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Tech Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">Tech<span>Store</span></a>
+
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+
+    <nav id="nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-title">
+        <h1>Contact Us</h1>
+        <p>Have a question? Send us a message.</p>
+    </section>
+
+    <section class="container contact">
+
+        <form class="form" action="#" method="post">
+
+            <h2>Send a Message</h2>
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Ahmed Ali" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"
+                   placeholder="you@example.com" required>
+
+            <label for="topic">Topic</label>
+
+            <select id="topic" name="topic">
+                <option>General Question</option>
+                <option>Product Information</option>
+                <option>Order</option>
+                <option>Feedback</option>
+            </select>
+
+            <label for="msg">Message</label>
+            <textarea id="msg" name="msg" required></textarea>
+
+            <button type="submit" class="btn">Send</button>
+
+        </form>
+
+        <aside class="info">
+
+            <h2>Our Information</h2>
+
+            <dl>
+                <dt>Address</dt>
+                <dd>Cairo, Egypt</dd>
+
+                <dt>Opening Hours</dt>
+                <dd>Every day, 10 AM to 10 PM</dd>
+
+                <dt>Phone</dt>
+                <dd>+20 100 000 0000</dd>
+
+                <dt>Email</dt>
+                <dd>info@techstore.com</dd>
+            </dl>
+
+        </aside>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Tech Store. All rights reserved.</p>
+
+    <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
