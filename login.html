@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login / Sign Up | Tech Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">Tech<span>Store</span></a>
+
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+
+    <nav id="nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" class="active">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-title">
+        <h1>Welcome to Tech Store</h1>
+        <p>Login to your account or create a new one.</p>
+    </section>
+
+    <section class="container">
+
+        <div class="contact">
+
+            <!-- Login Form -->
+            <form class="form" action="#" method="post">
+
+                <h2>Login</h2>
+
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email"
+                       name="email"
+                       placeholder="you@example.com"
+                       required>
+
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password"
+                       name="password"
+                       placeholder="Enter your password"
+                       required>
+
+                <button type="submit" class="btn">Login</button>
+
+                <p>
+                    Don't have an account?
+                    <a href="#signup">Sign Up</a>
+                </p>
+
+            </form>
+
+            <!-- Sign Up Form -->
+            <form class="form" id="signup" action="#" method="post">
+
+                <h2>Create Account</h2>
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname"
+                       name="fullname"
+                       placeholder="Enter your full name"
+                       required>
+
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email"
+                       name="email"
+                       placeholder="you@example.com"
+                       required>
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password"
+                       name="password"
+                       placeholder="Create a password"
+                       required>
+
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password"
+                       name="confirm_password"
+                       placeholder="Confirm your password"
+                       required>
+
+                <button type="submit" class="btn">Sign Up</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <h3>Tech Store</h3>
+
+    <p>Youssef Kromal wanna zakhary |512497350 | Dr/Dalia Magdy</p>
+
+    <p><strong>Submitted to:</strong> Dr. Alaa Gabr</p>
+
+    <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login / Sign Up</a></li>
+    </ul>
+
+    <p>&copy; 2026 Tech Store. All rights reserved.</p>
+
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
